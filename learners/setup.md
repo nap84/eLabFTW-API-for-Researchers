@@ -63,7 +63,7 @@ All course material (included a filled-out version of the notebook) will be avai
 
 ## Datasets
 
-Download the zipfile [workshop-data.zip](data/workshop-data.zip). Unzip and then upload to Jupyter Lab maintaining the file structure.
+Download the zipfile [workshop-data.zip](../episodes/data/workshop_data.zip). Unzip and then upload to Jupyter Lab maintaining the file structure.
 
 Since folder drag-and-drop is not currently supported, the easiest way to do this:
 
