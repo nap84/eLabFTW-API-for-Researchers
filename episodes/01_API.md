@@ -81,7 +81,7 @@ This gives us very basic information on the API. If we scroll down we find anoth
 
 Two things are important for this course: (1) the [HTML doc (v2)](https://doc.elabftw.net/api/elabapi-html/) and (2) the [Python Library (v2) link](https://github.com/elabftw/elabapi-python), the latter two of which we will get to later. The third, the version 2 documentation link, which leads to the APIs [Swagger documentation page](https://doc.elabftw.net/api/v2), which can also be helpful as a quick reference, however, we won't be using it here.
 
-We will mainly focus on the  to the [HTML doc (v2)](https://doc.elabftw.net/api/elabapi-html/). To the left, we have the various API methods allowed for each type of API, e.g. items (resources in the graphical user interface (GUI)), experiments, items, and so on.
+We will mainly focus on the  to the [HTML doc (v2)](https://doc.elabftw.net/api/elabapi-html/), which, again, is like the menu showing all of the things we can request from the kitchen (the server). To the left, we have the various API methods allowed for each type of API, e.g. items (resources in the graphical user interface (GUI)), experiments, items, and so on.
 
 Scrolling through the categories and knowing how eLabFTW is structured, we can get a pretty good idea of the types of interaction we can carry out. For instance, under [API METHODS - EXPERIMENTS](https://doc.elabftw.net/api/elabapi-html/#api-Experiments) we see there are options to delete, get, post, patch, and read.
 
