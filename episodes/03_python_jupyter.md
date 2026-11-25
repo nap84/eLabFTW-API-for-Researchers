@@ -64,7 +64,6 @@ These will be live coded in a Jupyter notebook.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
-
 ```python
 # Print a greeting
 print("Hello, eLabFTW researcher!")
@@ -101,14 +100,15 @@ print(a)
 
 ### 3. Lists (ordered collections)  
 
-We can define lists of objects. They can be any type of data. For example strings (but they could also be mixed type). 
+We can define lists of objects. They can be any type of data, for example a mix of strings and integers (and variables).
 
 We can use indexing to retrieve items (starts at 0!), slice lists, and append new items.
 
 ```python
-samples = ["S1", "S2", "S3"]   # create a list
+third_sample = 'three'
+samples = ["S1", 2, third_sample]   # create a list
 print(samples[0])              # first element → "S1"
-print(sample[2:3])             # slice, print part of list according to index
+print(samples[2:3])             # slice, print part of list according to index
 
 # Append a new sample name
 samples.append("S4")
@@ -119,7 +119,8 @@ print(samples)
 
 ```
 S1
-['S1', 'S2', 'S3', 'S4']
+['three']
+['S1', 2, 'three', 'S4']
 ```
 
 ### 4. Loop over a list (for‑loop) to create a dictionary
@@ -127,13 +128,13 @@ S1
 We can iterate over a series, such as a list, to perform operations on each item. In this case, we have another data type, a dictionary, which is a collection of key:value pairs. We have a pattern where we:
 
 1. Initialize an empty dictionary, which is done with curly braces.
-2. Iterate over the sample list.
-3. Assign the key (sample) in the dictionary a value (the length pf the sample name string).
+2. Iterate over the samples list.
+3. Assign the key (sample) in the dictionary a value. Here, we will use the dataype.
 
 ```python
 results = {}
 for sample in samples:
-    results[sample] = len(sample)   # store the length of the name
+    results[sample] = type(sample)   # store the length of the name
 
 print(results)
 ```
@@ -141,7 +142,7 @@ print(results)
 **Output**  
 
 ```
-{'S1': 2, 'S2': 2, 'S3': 2, 'S4': 2}
+{'S1': <class 'str'>, 2: <class 'int'>, 'three': <class 'str'>, 'S4': <class 'str'>}
 ```
 
 ### 5. Conditional statements  
